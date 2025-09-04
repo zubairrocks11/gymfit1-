@@ -1,0 +1,497 @@
+        /* navbar styles */
+        .nav-link{
+            color: white !important;
+            font-weight: 500;
+            font-size: 20px !important;
+            padding: 8px 2rem  !important;
+
+        }
+
+        /* logo styles */
+        .logo{
+
+            font-size: 30px;
+            color:  orange;
+        }
+
+        /* hero section start */
+        #hero {
+            /* background-image: url('/img.jpg');
+            background-size: cover;
+            background-position: center;
+           background-repeat: no-repeat; */
+
+           background: linear-gradient(rgba(0, 0, 0, 0.267),rgba(0, 0, 0, 0.281)), url('/bg-7.jpg') center/cover no-repeat;
+           height: 100vh;
+        }
+        .hero-banner{
+            height: 100vh;
+        }
+        h1{
+            color: white;
+        }
+        .btn{
+            display: inline-block;
+            margin-top: 20px;
+            color: white;
+            padding: 12px 25px !important;
+            background: linear-gradient(to left, orange, red);
+            transition: all 1s;
+        }
+         .btn:hover{
+            background: linear-gradient(to right, orange, red);
+            transform: translateY(-5px);
+            transition: all 1sec;
+        }
+         /* hero section end */
+
+
+        /* main section start */
+        #main{
+            height: fit-content;
+         
+            background:linear-gradient(rgba(0, 0, 0, 0.808),rgba(0, 0, 0, 0.849)) , url("/slide2.jpg") no-repeat center center fixed;
+
+        }
+        /* box styles */
+       .box {
+       
+            position: relative;
+            bottom: 50px;
+            text-align: center;
+            width: 300px;
+            height: 200px;
+            padding: 20px;
+             border: none;          
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .box h4{
+            margin-top: 20px;
+        }
+
+        
+        .box:hover{
+            color: white;
+        }
+        .box::before{
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 0;
+            z-index: -1;
+            /* overflow: hidden; */
+           
+        }
+
+    .box:hover::before {
+             background: linear-gradient(to left, orange, red);
+             height: 100%;
+            transition: all 1s;
+        }
+     
+    
+    .card1 img{
+  
+    }
+    .card1 h1{
+           color: black;
+    }
+    .offer{
+           height: fit-content;
+        
+    }
+    .offer p{
+          color: white;
+          padding-top: 2rem;
+    }
+
+
+    /* service section */
+    
+ .service-card {
+      position: relative;
+      z-index: 0;
+      overflow: hidden;
+    }
+ .service-card:hover, .service-card i:hover{
+      color: white;
+    }
+    .service-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 0;
+      z-index: -1;
+      transition: width 1s ease;
+      overflow: hidden;
+      
+    }
+
+    .service-card:hover::before {
+      background: linear-gradient(to left, orange, red);
+      height: 100%;
+      transition: all 1s;
+    }
+    .service-card i{
+        font-size: 44px;
+        color: red;
+    }
+    /* service section end */
+
+    /* // our gallery // */
+     /* #our-gallery {
+      position: relative;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+
+
+    #our-gallery::before{
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 0;
+      z-index: -1;
+      transition: width 1s ease;
+      overflow: hidden;
+
+    } */
+
+
+    /* testimonials section */
+    #testimonials{
+        background: linear-gradient(rgba(0, 0, 0, 0.808),rgba(0, 0, 0, 0.849)) , url("/bg-cta.jpg") no-repeat center/cover ;
+        color: white !important;
+    }
+    .test-card h3{
+        color: orange;
+       font-size: 4rem;
+    }
+    
+    #popular-courses {
+        height: fit-content;
+        background-color:lightsteelblue;
+    }
+    .course-card{
+        background-color: white;
+        border: 1px solid #ddd;
+        overflow: hidden;
+        transition: transform 0.3s;
+    }
+    .popular-card img{
+        width: fit-content;
+        
+    }
+    /* //footer// */
+
+     footer {
+      background-color: #333;
+      /* color: white; */
+      padding: 60px 0;
+    }
+    footer h5 {
+      color: white;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    footer p {
+      
+      font-size: 14px;
+      line-height: 1.7;
+      color: #6c757d;
+    }
+    footer a {
+      text-decoration: none;
+      color: #6c757d;
+      display: block;
+      margin-bottom: 8px;
+      transition: color 0.3s ease;
+    }
+   .sub-footer ul li a:hover, p:hover{
+        color: orange !important;
+       
+   }
+    
+    footer ul li{
+        list-style: none;
+        
+    }
+   .copyright {
+  background-color: #222;
+  color: #6c757d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;   /* vertical center kare */
+  padding: 15px 48px;
+  font-size: 20px;
+}
+
+.copyright ul {
+  list-style: none;   /* bullets hataye */
+  margin: 0;          /* default margin remove */
+  padding: 0;         /* default padding remove */
+}
+
+.copyright li {
+  margin: 0;          /* extra spacing hataye */
+  padding: 0;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;          /* icons ke beech ka equal gap */
+}
+.social-icons li a:hover{
+    color: orange !important;
+
+}
+
+/* <!-- //hero about section start// --> */
+#hero-about{
+    height: 400px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    /* height: fit-content; */
+    background: linear-gradient(rgba(0, 0, 0, 0.808),rgba(0, 0, 0, 0.849)) , url("/bg-image-2-1.jpg") no-repeat center/cover ;
+    color: white !important;
+    background-color: red;
+    
+
+
+ 
+}
+/* //about section// */
+ .about-section {
+      /* padding: 60px 0; */
+    }
+    .about-images img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+     
+     
+      
+    }
+    .about-text h2 {
+      font-weight: 800;
+      font-size: 40px;
+      color: #6c757d;
+      
+    }
+    .about-text h3 {
+      font-weight: 800;
+      font-size: 32px;
+    }
+    
+    
+    .about-text p {
+      color: #6c757d!important;
+      margin: 15px 0;
+    }
+    /* //WHY CHOOSE US section// */
+
+   .choose-section {
+            position: relative;
+            margin-bottom: 60px;
+            
+        }
+
+        .choose-section::before {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(to left, orange, red);
+           margin: 0 auto;
+           
+          
+        }
+        
+        .choose-section h2 {
+            font-weight: 700;
+            font-size: 50px;
+            color: black;
+            margin-bottom: 20px;
+        }
+        
+        
+        
+        .feature-box {
+            background: black;
+            color: white;
+            padding: 30px 25px;
+            transition: all 0.3s ease;
+            height: 100%;
+            text-align: center;
+
+        }
+         .feature-box .feature-icon{
+            background-color: black;
+         }
+        
+        .feature-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+            cursor: pointer;
+        }
+
+/* //3 card// */
+
+.feature-box1 {
+            background: white;
+            color: black;
+            padding: 30px 25px;
+            /* box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08); */
+            transition: all 0.3s ease;
+            height: 100%;
+            text-align: center;
+        }
+        
+        .feature-box1:hover {
+            transform: translateY(-10px);
+            background: black;
+            color: white;
+        }
+
+
+
+
+        
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            line-height: 80px;
+            margin: auto;
+            background: white;
+            border-radius: 50%;
+            color: red;
+            font-size: 32px;
+            transition: all 0.3s ease;
+        }
+        
+        .feature-box1:hover .feature-icon {
+         background-color: black;
+            
+            
+         
+        }
+        
+        .feature-box h3 {
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: white;
+        }
+        
+        .feature-box p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* //trainer section css// */
+
+      #trainer {
+      height: fit-content;
+      background-color: lightgrey;
+      }
+    
+    .trainer-box img{
+      /* width: 300px; */
+      height: 600px;
+      object-fit: cover;
+    
+     
+    }
+    .trainer-box1 {
+      background-color: lightgrey ;
+       /* width: 300px; */
+      /* height: 600px; */
+      /* padding: 30px; */
+      font-size: 1.5rem;
+      font-weight: 700;
+      
+    }
+
+    .trainer-box1 h1 {
+      color: orangered;
+      font-size: 32px;
+      margin-bottom: 5px;
+    }
+    .trainer-box1 h4 {
+       color: #6c757d!important;
+      font-size: 20px;
+      /* margin-bottom: 25px; */
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .trainer-box1 p {
+      
+      /* line-height: 1.6; */
+      /* margin-bottom: 50px; */
+      color: #6c757d!important;
+      
+    }
+    .social-icons1 {
+      display: flex;
+      gap: 15px;          /* icons ke beech ka equal gap */
+      list-style: none;
+      
+      
+
+    }
+    .social-icons1 li a{
+      color: #6c757d!important;
+    }
+        
+       
+   
+   
+
+
+
+/* cousrse */
+
+#courses i{
+  color: orange;
+  font-size: 2rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ul {
+  display: block;
+  list-style-type: disc;
+  margin-block-start: 1em;   /* top margin */
+  margin-block-end: 1em;     /* bottom margin */
+  padding-inline-start: 40px; /* left padding */
+}
+/* li {
+  display: list-item;
+  /* margin/padding = 0 by default */
+}
+ */ */
